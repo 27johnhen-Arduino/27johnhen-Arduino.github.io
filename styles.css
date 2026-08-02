@@ -1,0 +1,32 @@
+body {
+  background-color:springgreen;
+}
+h1 {
+  color:red;
+  font: 32px monospace;
+}
+h2 {
+  color:red;
+  font: 24px monospace;
+}
+p {
+  color:red;
+  font: 16px monospace;
+}
+a {
+  color:red;
+  font: 16px monospace;
+}
+.button {
+  background-color: gold;
+  border-color: crimson;
+  border-width: 6px;
+  border-radius: 4px;
+  border-style: ridge;
+  padding: 15px 32px;
+  color: crimson;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  font: 20px monospace;
+}
